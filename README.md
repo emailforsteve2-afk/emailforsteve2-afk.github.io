@@ -1,6 +1,6 @@
-﻿# emailforsteve2-afk.github.io
+# emailforsteve2-afk.github.io
 
-Public pages for SealTeam Designs apps.
+Public pages for SEAL Software Development LLC apps.
 
 - Home: https://emailforsteve2-afk.github.io/
 - User guide: https://emailforsteve2-afk.github.io/user-guide.html
